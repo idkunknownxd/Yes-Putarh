@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>x2eliteghost's Anime Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🎌 x2eliteghost's Anime Tracker</h1>
+            <p>Your personal anime collection and tracking system</p>
+        </header>
+
+        <!-- Controls -->
+        <div class="controls">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search anime by title or genre..." />
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <div class="filter-sort-container">
+                <select id="sortSelect">
+                    <option value="default">Sort by...</option>
+                    <option value="title">Title (A-Z)</option>
+                    <option value="year">Year (Latest)</option>
+                    <option value="rating">Rating (Highest)</option>
+                </select>
+
+                <select id="genreFilter">
+                    <option value="all">All Genres</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-number" id="totalAnime">0</span>
+                <span class="stat-label">Total Anime</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="averageRating">0.0</span>
+                <span class="stat-label">Average Rating</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="topRatedCount">0</span>
+                <span class="stat-label">8.5+ Rated</span>
+            </div>
+        </div>
+
+        <!-- Loading -->
+        <div id="loading" class="loading">
+            <div class="loader"></div>
+            <p>Loading your anime collection...</p>
+        </div>
+
+        <!-- Anime Grid -->
+        <div id="animeGrid" class="anime-grid">
+            <!-- Anime cards will be inserted here -->
+        </div>
+
+        <!-- No Results -->
+        <div id="noResults" class="no-results" style="display: none;">
+            <h3>No anime found</h3>
+            <p>Try adjusting your search or filter criteria.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

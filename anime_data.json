@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "title": "Attack on Titan",
+    "year": 2013,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/2c3e50/ffffff?text=Attack+on+Titan",
+    "rating": 8.8
+  },
+  {
+    "id": 2,
+    "title": "Naruto",
+    "year": 2002,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/e74c3c/ffffff?text=Naruto",
+    "rating": 8.3
+  },
+  {
+    "id": 3,
+    "title": "One Piece",
+    "year": 1999,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Comedy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/3498db/ffffff?text=One+Piece",
+    "rating": 8.8
+  },
+  {
+    "id": 4,
+    "title": "Demon Slayer",
+    "year": 2019,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/9b59b6/ffffff?text=Demon+Slayer",
+    "rating": 8.7
+  },
+  {
+    "id": 5,
+    "title": "My Hero Academia",
+    "year": 2016,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Superhero"
+    ],
+    "cover": "https://via.placeholder.com/300x400/1abc9c/ffffff?text=My+Hero+Academia",
+    "rating": 8.4
+  },
+  {
+    "id": 6,
+    "title": "Fullmetal Alchemist: Brotherhood",
+    "year": 2009,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "cover": "https://via.placeholder.com/300x400/f39c12/ffffff?text=FMA+Brotherhood",
+    "rating": 9.1
+  },
+  {
+    "id": 7,
+    "title": "Death Note",
+    "year": 2006,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "cover": "https://via.placeholder.com/300x400/34495e/ffffff?text=Death+Note",
+    "rating": 8.9
+  },
+  {
+    "id": 8,
+    "title": "Tokyo Ghoul",
+    "year": 2014,
+    "genres": [
+      "Action",
+      "Horror",
+      "Mystery"
+    ],
+    "cover": "https://via.placeholder.com/300x400/8e44ad/ffffff?text=Tokyo+Ghoul",
+    "rating": 8.0
+  },
+  {
+    "id": 9,
+    "title": "Sword Art Online",
+    "year": 2012,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/16a085/ffffff?text=Sword+Art+Online",
+    "rating": 7.7
+  },
+  {
+    "id": 10,
+    "title": "Bleach",
+    "year": 2004,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Supernatural"
+    ],
+    "cover": "https://via.placeholder.com/300x400/e67e22/ffffff?text=Bleach",
+    "rating": 8.2
+  },
+  {
+    "id": 11,
+    "title": "Naruto Shippuden",
+    "year": 2007,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/c0392b/ffffff?text=Naruto+Shippuden",
+    "rating": 8.6
+  },
+  {
+    "id": 12,
+    "title": "Dragon Ball Z",
+    "year": 1989,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/f1c40f/ffffff?text=Dragon+Ball+Z",
+    "rating": 8.7
+  },
+  {
+    "id": 13,
+    "title": "One Punch Man",
+    "year": 2015,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Superhero"
+    ],
+    "cover": "https://via.placeholder.com/300x400/95a5a6/ffffff?text=One+Punch+Man",
+    "rating": 8.8
+  },
+  {
+    "id": 14,
+    "title": "Attack on Titan: The Final Season",
+    "year": 2020,
+    "genres": [
+      "Action",
+      "Drama",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/2c3e50/ffffff?text=AOT+Final",
+    "rating": 9.0
+  },
+  {
+    "id": 15,
+    "title": "Cowboy Bebop",
+    "year": 1998,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "cover": "https://via.placeholder.com/300x400/27ae60/ffffff?text=Cowboy+Bebop",
+    "rating": 8.9
+  },
+  {
+    "id": 16,
+    "title": "Neon Genesis Evangelion",
+    "year": 1995,
+    "genres": [
+      "Action",
+      "Drama",
+      "Mecha"
+    ],
+    "cover": "https://via.placeholder.com/300x400/9013fe/ffffff?text=Evangelion",
+    "rating": 8.5
+  },
+  {
+    "id": 17,
+    "title": "Steins;Gate",
+    "year": 2011,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "cover": "https://via.placeholder.com/300x400/e74c3c/ffffff?text=Steins+Gate",
+    "rating": 8.8
+  },
+  {
+    "id": 18,
+    "title": "Your Name",
+    "year": 2016,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/3498db/ffffff?text=Your+Name",
+    "rating": 8.4
+  },
+  {
+    "id": 19,
+    "title": "Spirited Away",
+    "year": 2001,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "cover": "https://via.placeholder.com/300x400/1abc9c/ffffff?text=Spirited+Away",
+    "rating": 8.6
+  },
+  {
+    "id": 20,
+    "title": "My Neighbor Totoro",
+    "year": 1988,
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/f39c12/ffffff?text=Totoro",
+    "rating": 8.2
+  },
+  {
+    "id": 21,
+    "title": "Code Geass: Lelouch of the Rebellion",
+    "year": 2006,
+    "genres": [
+      "Action",
+      "Mecha",
+      "Psychological"
+    ],
+    "cover": "https://via.placeholder.com/300x400/8e44ad/ffffff?text=Code+Geass",
+    "rating": 8.7
+  },
+  {
+    "id": 22,
+    "title": "Akira",
+    "year": 1988,
+    "genres": [
+      "Animation",
+      "Action",
+      "Sci-Fi"
+    ],
+    "cover": "https://via.placeholder.com/300x400/16a085/ffffff?text=Akira",
+    "rating": 8.0
+  },
+  {
+    "id": 23,
+    "title": "Ghost in the Shell",
+    "year": 1995,
+    "genres": [
+      "Animation",
+      "Action",
+      "Sci-Fi"
+    ],
+    "cover": "https://via.placeholder.com/300x400/e67e22/ffffff?text=Ghost+Shell",
+    "rating": 8.0
+  },
+  {
+    "id": 24,
+    "title": "Perfect Blue",
+    "year": 1997,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Mystery"
+    ],
+    "cover": "https://via.placeholder.com/300x400/34495e/ffffff?text=Perfect+Blue",
+    "rating": 8.0
+  },
+  {
+    "id": 25,
+    "title": "Paprika",
+    "year": 2006,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "cover": "https://via.placeholder.com/300x400/f1c40f/ffffff?text=Paprika",
+    "rating": 7.7
+  },
+  {
+    "id": 26,
+    "title": "Howl's Moving Castle",
+    "year": 2004,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "cover": "https://via.placeholder.com/300x400/95a5a6/ffffff?text=Howls+Castle",
+    "rating": 8.2
+  },
+  {
+    "id": 27,
+    "title": "Princess Mononoke",
+    "year": 1997,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/27ae60/ffffff?text=Mononoke",
+    "rating": 8.4
+  },
+  {
+    "id": 28,
+    "title": "The Wind Rises",
+    "year": 2013,
+    "genres": [
+      "Animation",
+      "Biography",
+      "Drama"
+    ],
+    "cover": "https://via.placeholder.com/300x400/9013fe/ffffff?text=Wind+Rises",
+    "rating": 7.8
+  },
+  {
+    "id": 29,
+    "title": "The Tale of the Princess Kaguya",
+    "year": 2013,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/e74c3c/ffffff?text=Kaguya",
+    "rating": 8.0
+  },
+  {
+    "id": 30,
+    "title": "The Secret World of Arrietty",
+    "year": 2010,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "cover": "https://via.placeholder.com/300x400/3498db/ffffff?text=Arrietty",
+    "rating": 6.9
+  },
+  {
+    "id": 31,
+    "title": "Kiki's Delivery Service",
+    "year": 1989,
+    "genres": [
+      "Animation",
+      "Family",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/1abc9c/ffffff?text=Kiki",
+    "rating": 7.9
+  },
+  {
+    "id": 32,
+    "title": "Castle in the Sky",
+    "year": 1986,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "cover": "https://via.placeholder.com/300x400/f39c12/ffffff?text=Castle+Sky",
+    "rating": 8.0
+  },
+  {
+    "id": 33,
+    "title": "The Cat Returns",
+    "year": 2002,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/8e44ad/ffffff?text=Cat+Returns",
+    "rating": 7.2
+  },
+  {
+    "id": 34,
+    "title": "Whisper of the Heart",
+    "year": 1995,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Family"
+    ],
+    "cover": "https://via.placeholder.com/300x400/16a085/ffffff?text=Whisper+Heart",
+    "rating": 7.9
+  },
+  {
+    "id": 35,
+    "title": "Ponyo",
+    "year": 2008,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Family"
+    ],
+    "cover": "https://via.placeholder.com/300x400/e67e22/ffffff?text=Ponyo",
+    "rating": 6.7
+  },
+  {
+    "id": 36,
+    "title": "The Red Turtle",
+    "year": 2016,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Drama"
+    ],
+    "cover": "https://via.placeholder.com/300x400/34495e/ffffff?text=Red+Turtle",
+    "rating": 6.6
+  },
+  {
+    "id": 37,
+    "title": "When Marnie Was There",
+    "year": 2014,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Mystery"
+    ],
+    "cover": "https://via.placeholder.com/300x400/f1c40f/ffffff?text=Marnie",
+    "rating": 7.6
+  },
+  {
+    "id": 38,
+    "title": "From Up on Poppy Hill",
+    "year": 2011,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "cover": "https://via.placeholder.com/300x400/95a5a6/ffffff?text=Poppy+Hill",
+    "rating": 7.3
+  },
+  {
+    "id": 39,
+    "title": "Hunter x Hunter",
+    "year": 2011,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/27ae60/ffffff?text=Hunter+Hunter",
+    "rating": 9.0
+  },
+  {
+    "id": 40,
+    "title": "Mob Psycho 100",
+    "year": 2016,
+    "genres": [
+      "Action",
+      "Comedy",
+      "Supernatural"
+    ],
+    "cover": "https://via.placeholder.com/300x400/9013fe/ffffff?text=Mob+Psycho",
+    "rating": 8.6
+  },
+  {
+    "id": 41,
+    "title": "Jujutsu Kaisen",
+    "year": 2020,
+    "genres": [
+      "Action",
+      "Horror",
+      "Supernatural"
+    ],
+    "cover": "https://via.placeholder.com/300x400/e74c3c/ffffff?text=Jujutsu+Kaisen",
+    "rating": 8.5
+  },
+  {
+    "id": 42,
+    "title": "Chainsaw Man",
+    "year": 2022,
+    "genres": [
+      "Action",
+      "Horror",
+      "Supernatural"
+    ],
+    "cover": "https://via.placeholder.com/300x400/3498db/ffffff?text=Chainsaw+Man",
+    "rating": 8.4
+  },
+  {
+    "id": 43,
+    "title": "Violet Evergarden",
+    "year": 2018,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "cover": "https://via.placeholder.com/300x400/1abc9c/ffffff?text=Violet+Evergarden",
+    "rating": 8.5
+  },
+  {
+    "id": 44,
+    "title": "A Silent Voice",
+    "year": 2016,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "cover": "https://via.placeholder.com/300x400/f39c12/ffffff?text=Silent+Voice",
+    "rating": 8.1
+  },
+  {
+    "id": 45,
+    "title": "Weathering With You",
+    "year": 2019,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "cover": "https://via.placeholder.com/300x400/8e44ad/ffffff?text=Weathering+You",
+    "rating": 7.5
+  },
+  {
+    "id": 46,
+    "title": "5 Centimeters Per Second",
+    "year": 2007,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "cover": "https://via.placeholder.com/300x400/16a085/ffffff?text=5cm+Second",
+    "rating": 7.6
+  },
+  {
+    "id": 47,
+    "title": "The Garden of Words",
+    "year": 2013,
+    "genres": [
+      "Animation",
+      "Drama",
+      "Romance"
+    ],
+    "cover": "https://via.placeholder.com/300x400/e67e22/ffffff?text=Garden+Words",
+    "rating": 7.4
+  },
+  {
+    "id": 48,
+    "title": "Grave of the Fireflies",
+    "year": 1988,
+    "genres": [
+      "Animation",
+      "Drama",
+      "War"
+    ],
+    "cover": "https://via.placeholder.com/300x400/34495e/ffffff?text=Fireflies",
+    "rating": 8.5
+  },
+  {
+    "id": 49,
+    "title": "Porco Rosso",
+    "year": 1992,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Comedy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/f1c40f/ffffff?text=Porco+Rosso",
+    "rating": 7.7
+  },
+  {
+    "id": 50,
+    "title": "Nausica\u00e4 of the Valley of the Wind",
+    "year": 1984,
+    "genres": [
+      "Animation",
+      "Adventure",
+      "Fantasy"
+    ],
+    "cover": "https://via.placeholder.com/300x400/95a5a6/ffffff?text=Nausicaa",
+    "rating": 8.0
+  }
+]
